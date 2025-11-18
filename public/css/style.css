@@ -5,39 +5,31 @@
 body {
   background: #333;
 }
-h3,
-p {
+h2, h3, ul, p {
+  text-align: center;
+  margin: 20px;
   color: #eee;
-  margin: 10px 0;
+  list-style-type: none;
+}
+h2 {
+  border-bottom: solid 1px #0ff;
   font-size: 200%;
 }
 h3 {
-  margin-bottom: 20px;
-}
-.gta {
-  margin: 50px 2%;
-}
-div img {
-  height: 100%;
-  margin: 10px;
+  font-size: 150%;
 }
 a button {
   background-color: #333;
   border-radius: 5px;
-  border: #33e solid 2px;
-  color: #33e;
+  border: #0ff solid 2px;
+  color: #0ff;
   text-decoration: none;
   cursor: pointer;
-  width: 100%;
+  width: 50%;
   height: 50px;
-  margin: 10px;
+  margin: 10px 25%;
 }
 button:hover {
   background-color: #eee;
-}
-.boutons {
-  display: flex;
-  flex-direction: column;
-  width: 200px;
-  margin: 10% 20%;
+  color: #333;
 }
