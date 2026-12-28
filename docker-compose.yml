@@ -1,0 +1,22 @@
+services:
+  gta-cheats:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./src:/app/src
+      - ./index.html:/app/index.html
+    environment:
+      - VITE_APP_NAME=GTA Cheats Codes
+    command: npm run dev -- --host 0.0.0.0
+
+  gta-cheats-prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    environment:
+      - NODE_ENV=production

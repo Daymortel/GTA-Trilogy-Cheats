@@ -1,0 +1,29 @@
+# Node modules
+node_modules
+npm-debug.log*
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Dev environment
+.env
+.env.local
+
+# Docker files
+Dockerfile
+Dockerfile.dev
+Dockerfile.prod
+
+# Build output
+dist
+
+# OS files
+.DS_Store
+Thumbs.db
